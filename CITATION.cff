@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset or research, please cite Granula Studio."
+title: "Russian B2B Websites AI-Search (GEO/AEO) and 152-FZ Technical Readiness Dataset (December 2026)"
+type: dataset
+authors:
+  - name: "Granula Studio"
+    website: "https://granulastudio.ru"
+date-released: "2026-12-05"
+version: "1.0.0"
+url: "https://granulastudio.ru/issledovanie-120-b2b-saytov-rf-aeo-geo-2026/"
+keywords:
+  - GEO
+  - AEO
+  - llms.txt
+  - Schema.org
+  - JSON-LD
+  - B2B
+  - Russia
+  - SEO
+license: CC-BY-4.0
